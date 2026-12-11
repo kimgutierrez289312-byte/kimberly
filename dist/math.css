@@ -1,0 +1,81 @@
+.math-page{background:#fcfaff}
+.math-wrap{max-width:1090px}
+.math-top{position:sticky;top:0;z-index:4;background:#fff}
+.math-hero{margin:21px 0 16px;padding:clamp(14px,3vw,24px);background:linear-gradient(112deg,#ddf7ed,#eee6ff);border:1px solid #e6dff2;border-radius:22px}
+.math-hero h1{font-size:clamp(1.9rem,5.4vw,3rem);line-height:1.1;letter-spacing:-.05em;margin-bottom:5px}
+.math-hero p{margin-bottom:9px}
+.math-hero progress{width:min(150px,30vw);margin-right:7px}
+.math-hero span{font-size:.95em;font-weight:750}
+.math-layout{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(200px,1fr);gap:14px;margin-bottom:24px}
+.math-sidebar{background:#f0ebfb;border-radius:17px;padding:14px;align-self:start}
+.math-sidebar summary{font-weight:850;cursor:pointer}
+.math-sidebar ol{padding-left:1.45rem;margin:7px 0 13px}
+.math-sidebar li{padding:2px 1px}
+.math-sidebar li button{border:0;background:none;line-height:1.23;text-align:left;padding:7px 2px;font-weight:750;min-height:39px;color:#423374}
+.math-sidebar li .locked{color:#5f5974;font-size:.91em;display:block;padding:5px 2px}
+.math-sidebar li [aria-current=step]{text-decoration:underline;color:#0f5e4b}
+.ruler-link{display:block;font-weight:750;font-size:.91em}
+.math-panel{scroll-margin-top:85px;min-height:390px}
+.math-panel h2{margin:6px 0 12px}
+.math-panel h2,.math-panel h3{overflow-wrap:anywhere}
+.math-panel .lead{font-size:1.06rem;line-height:1.5;margin:4px 0 12px}
+.math-panel .probe{margin:12px 0 8px;line-height:1.24;font-size:clamp(1.15rem,4vw,1.4rem)}
+.math-cue{color:#5c5170;margin:0 0 12px}
+.math-step-list{list-style:none;padding:0;margin:0 0 16px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.math-step-list li{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;text-align:center;line-height:1.13;min-height:65px;background:#f2edf9;border:1px solid #eee4f3;border-radius:10px;padding:6px 1px;color:#504260;font-size:clamp(.68rem,1.8vw,.86rem);font-weight:760}
+.math-step-list li span{display:grid;place-items:center;width:23px;height:23px;flex:none;background:#fff;border:1px solid #e6d9f1;border-radius:50%;color:#624681}
+.math-step-list li[aria-current=step]{background:#6c46a9;color:#fff;border-color:#6c46a9}
+.math-step-list li[aria-current=step] span{border-color:#fff}
+.math-bank-trigger{border:1px solid #cdb6e6;color:#44276c;background:#f4e8ff;border-radius:11px;min-height:43px;padding:7px 11px;font-weight:850;line-height:1.15}
+.math-bank-trigger:hover{background:#ede0f8}
+.math-concept{display:grid;grid-template-columns:minmax(85px,.65fr) minmax(0,1.5fr);gap:15px;align-items:center;padding:12px;background:#fbf5ff;border:1px solid #eee2f7;border-radius:14px;margin-bottom:12px}
+.math-concept .lead{margin:0}
+.math-art{display:block;width:100%;height:auto;margin:auto;overflow:visible}
+.math-concept .math-art{max-height:140px}
+.math-bank-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px;list-style:none;padding:0;margin:0}
+.math-bank-card{display:flex;min-width:0;flex-direction:column;align-items:flex-start;border:1px solid #e8d8f1;border-radius:14px;padding:9px;background:#fff;color:#42315e}
+.math-bank-art{border-radius:10px;background:#f0e8f9;display:grid;place-items:center;align-self:stretch;height:105px;padding:6px}
+.math-bank-card:nth-child(3n+2) .math-bank-art{background:#e7f6f3}
+.math-bank-card:nth-child(3n+3) .math-bank-art{background:#fff1db}
+.math-bank-art .math-art{max-height:92px}
+.math-bank-card h4{line-height:1.15;margin:8px 0 4px}
+.math-bank-card p{font-size:.88rem;line-height:1.34;margin:0 0 8px}
+.math-bank-card button{margin-top:auto;min-height:37px;font-size:.86rem;padding:4px 8px}
+.math-bank-dialog{background:#fcf8ff;color:#302446;border:1px solid #d8bde8;border-radius:20px;padding:0;max-width:min(800px,calc(100% - 20px));width:calc(100% - 20px);max-height:86vh;max-height:86dvh}
+.math-bank-dialog::backdrop{background:#25153588}
+.math-dialog-header{position:sticky;top:0;z-index:1;background:#fcf8ff;border-bottom:1px solid #f0e5f7;padding:9px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.math-dialog-header h2{font-size:clamp(1.05rem,3vw,1.4rem);line-height:1.2;margin:0}
+.math-bank-dialog #bank-body{padding:12px}
+.math-worked{border-radius:14px;border:1px solid #e7d5f2;background:#fcf6ff;padding:10px 14px}
+.math-worked .lead{margin-top:7px}
+.math-example-art{background:#fff;border-radius:11px;padding:8px;margin:0 0 10px}
+.math-example-art .math-art{max-width:390px;max-height:180px}
+.math-equation{font-size:clamp(1.11rem,3.5vw,1.55rem);font-weight:850;padding:6px;text-align:center;color:#594288}
+.math-success{border:1px solid #b5e7d3;background:#e7f9f0;padding:15px;border-radius:13px;margin-top:8px}
+.math-panel label{display:block;font-weight:bold;margin-bottom:5px}
+.math-panel input{border:1px solid #8875ac;padding:9px 10px;border-radius:9px;min-height:47px;font:inherit;color:#28234e;width:min(160px,100%);min-width:0}
+.math-panel input:focus-visible{outline:3px solid #8a62cc;outline-offset:2px}
+.number-form{margin-top:10px}
+.number-form .actions{gap:10px}
+.math-panel .exit{align-items:center}
+.math-options .option{min-width:55px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:min(3vw,12px)}
+.math-options .option b{font-size:clamp(1.04rem,3.2vw,1.35rem);line-height:1.15}
+.math-options .option small{font-size:.84rem}
+.math-game-kicker{display:flex;align-items:center;gap:11px;flex-wrap:wrap}
+.math-stars{color:#996121;font-size:1.35rem;line-height:1.1;letter-spacing:.08em}
+.math-review-link{margin-top:13px;border-top:1px solid #f0e6f5;padding-top:10px}
+@media(max-width:700px){
+ .math-layout{grid-template-columns:minmax(0,1fr)}
+ .math-wrap .math-hero{margin-top:15px}
+ .math-panel{padding:15px}
+}
+@media(max-width:420px){
+ .math-top .bar{gap:6px;min-height:63px}
+ .math-top .brand{gap:4px;font-size:.92rem}
+ .math-top .logo{display:none}
+ .math-top .lang button{padding-inline:7px}
+ .math-bank-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .math-bank-art{height:91px}
+ .math-concept{grid-template-columns:1fr}
+ .math-concept .math-art{max-width:174px;max-height:110px}
+}

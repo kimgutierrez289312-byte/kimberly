@@ -1,0 +1,18 @@
+.step-cues{list-style:none;padding:0;margin:0 0 16px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.step-cues li{display:flex;align-items:center;gap:6px;padding:8px;font-size:.85rem;line-height:1.2;border-radius:10px;color:#483c63;background:#f4f0fa;font-weight:740}
+.step-cues b,.mission-num{display:inline-grid;place-items:center;min-width:1.55em;min-height:1.55em;border-radius:50%;background:#fff;color:#4e327d;font-weight:850}
+.step-cues [aria-current=step]{background:#56378c;color:white}
+.read-hear{padding:12px 15px;background:#f4effb;border-radius:13px;margin:12px 0 17px}
+.read-hear p{margin:0 0 8px;max-width:57ch}.read-hear summary{font-weight:760;cursor:pointer}.read-hear details p{margin-top:9px}
+.practice-cue{border-left:4px solid #8866bd;padding:9px 12px;background:#f7f3fd;border-radius:8px;margin:12px 0}.practice-cue p{margin:0}
+.focus-lead{margin:10px 0}.start-chip{padding:6px 12px;border-radius:14px;background:#fff;color:#4e327d;font-weight:850;margin-top:7px}
+.snow-class .hero{display:none}.snow-class .hero:target{display:grid}.snow-class .lesson{margin-top:20px}
+.snow-class .stops button{display:flex;align-items:center;gap:6px;justify-content:center}.snow-class .stops button[aria-current=step] .mission-num{background:#fff;color:#4e327d}
+.snow-class .cine{min-height:0;aspect-ratio:auto}.snow-class .cine:not(:has(iframe)){background-image:linear-gradient(90deg,#28164b20,#28164b55),url(snow.svg);background-size:cover;background-position:center 57%;min-height:125px}.snow-class .cine:has(iframe){aspect-ratio:16/9}
+.vocab-focus{padding:16px;border-radius:17px;background:#efe8fa;text-align:center;border:1px solid #dfd4f4}.vocab-focus .emoji{font-size:4rem;display:block;line-height:1.25}.vocab-focus strong{font-size:1.6rem;display:block}.vocab-focus .actions{justify-content:center}.vocab-focus .translation{display:block;color:#4d405f}
+.memory{padding:10px;border-radius:12px;background:#f5effb}.memory p{margin:7px 0}
+.math-layout.focus-first{grid-template-columns:minmax(0,2.4fr) minmax(200px,1fr)}.math-layout.focus-first .math-sidebar{order:2}.math-layout.focus-first .math-panel{order:1}
+@media(max-width:700px){.math-layout.focus-first{grid-template-columns:1fr}.step-cues li{display:block;text-align:center;padding:6px 4px}.step-cues b{display:grid;margin:0 auto 4px}.snow-class .stops button{flex-direction:column}.snow-class .lesson{margin-top:12px}}
+.mini-instructions{padding-left:1.4rem;margin:0 0 10px}.mini-instructions li{padding:2px 0}.mini-instructions li::marker{font-weight:850;color:#5c3e8c}
+.mass-visual{display:flex;gap:10px;margin-bottom:7px}.mass-visual span{flex:1;border-radius:10px;background:white;text-align:center;padding:6px 3px}.mass-visual small{font-size:.72em}
+.explore{margin:11px 0 15px}.explore p{margin:0 0 7px}.explore .focus-lead{margin-top:8px;background:#f2ecfc;border-radius:8px;padding:8px 10px}.explore button[aria-pressed=true]{background:#56378c;color:#fff;border-color:#56378c}.snow-class .route-head{margin-bottom:8px}.snow-class .route-head h2{font-size:clamp(1.65rem,5vw,2.6rem)}

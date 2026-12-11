@@ -1,0 +1,45 @@
+const subjects=[
+{id:'english',icon:'🎵',name:['Inglés','English'],title:['Misión Polo Norte','North Pole Mission'],blurb:['Escucha, juega con rimas y canta At the North Pole.','Listen, play with rhymes, and sing At the North Pole.'],time:25,theme:'lilac'},
+{id:'math',icon:'📏',name:['Matemáticas','Math'],title:['Ruta de Matemáticas','Math trail'],blurb:['8 temas: gramos, kilogramos, longitud y fracciones.','8 topics: grams, kilograms, length, and fractions.'],time:8,theme:'mint',
+steps:[
+ ['Conoce tu regla','Meet your ruler','Busca el 0 en tu regla. Las rayitas grandes marcan los centímetros. La distancia del 0 al 1 es 1 centímetro, o 1 cm.','Find the 0 on your ruler. The large marks show centimeters. The distance from 0 to 1 is 1 centimeter, or 1 cm.'],
+ ['Mira un ejemplo','Look at an example','Pon una punta del lápiz en el 0. Mira dónde termina la otra punta. En el dibujo llega al 5, así que el lápiz mide 5 cm.','Put one end of the pencil at 0. Look where the other end stops. In the picture, it reaches 5, so the pencil is 5 cm long.'],
+ ['Pruébalo en casa','Try it at home','Pon una goma de borrar sobre la regla. Alinea una punta con el 0. Mira dónde termina y di: «Mi goma mide ___ centímetros». Si queda entre dos marcas, puedes decir entre cuáles.','Put an eraser along the ruler. Line up one end with 0. Look where it ends and say, “My eraser is ___ centimeters long.” If it ends between two marks, say which two.']
+],qs:[
+ ['¿En qué número pones la primera punta?','Which number do you line up the first end with?',['1','0','5'],['1','0','5'],1,'Empieza en la marca del 0, no en el borde de la regla.','Start at the 0 mark, not the edge of the ruler.'],
+ ['Un crayón va del 0 al 6. ¿Cuánto mide?','A crayon goes from 0 to 6. How long is it?',['5 cm','6 cm','7 cm'],['5 cm','6 cm','7 cm'],1,'Como empieza en 0, el número donde termina dice la medida.','Since it starts at 0, the end number tells you its length.'],
+ ['Una cinta empieza en el 2 y termina en el 7. ¿Cuánto mide?','A ribbon starts at 2 and ends at 7. How long is it?',['7 cm','9 cm','5 cm'],['7 cm','9 cm','5 cm'],2,'Cuenta los espacios entre el 2 y el 7: hay cinco.','Count the spaces between 2 and 7: there are five.']
+],badge:['¡Ya puedes medir tres cosas más!','You can now measure three more things!']},
+{id:'spanish',icon:'📖',name:['Español','Spanish'],title:['Detective de poemas','Poem detective'],blurb:['Encuentra el título, los versos y las estrofas.','Find the title, lines, and stanzas.'],time:8,theme:'pink',
+steps:[
+ ['Un poema es como un jardín','A poem is like a garden','El título es el letrero que dice cómo se llama el jardín. Cada verso es una sola línea del poema. Una estrofa es un grupito de versos.','The title is the sign that names the garden. Each verse is one line of the poem. A stanza is a little group of lines.'],
+ ['Mira el poema','Look at the poem','El letrero dice «El jardín de luna». Ese es el título. Señala una sola línea: ese es un verso. Ahora señala un grupo entero: esa es una estrofa. El hueco en blanco separa las estrofas.','The sign says “The Moon Garden.” That is the title. Point to one line: that is a verse. Now point to a whole group: that is a stanza. The blank line separates the stanzas.'],
+ ['Ahora sin ayuda','Now without help','Pídele a alguien que señale el título, una línea o un grupo. Tú di su nombre sin mirar las opciones: título, verso o estrofa. Después escucha las palabras al final de las líneas. ¿Cuáles riman?','Ask someone to point to the title, one line, or a group. Name it without looking at choices: title, verse, or stanza. Then listen to the words at the ends of the lines. Which rhyme?']
+],qs:[
+ ['¿Cómo se llama el letrero que le da nombre al poema?','What is the sign that names the poem called?',['Estrofa','Título','Verso'],['Stanza','Title','Verse'],1,'El título es el nombre del poema.','The title is the name of the poem.'],
+ ['¿Cuántas estrofas hay en el poema del jardín?','How many stanzas are in the garden poem?',['2','1','4'],['2','1','4'],0,'Hay dos grupos de versos, separados por un espacio.','There are two groups of lines with a space between them.'],
+ ['¿Qué palabras riman en español: «brilla el sol / pasa un caracol»?','Which words rhyme in Spanish: “brilla el sol / pasa un caracol”?',['pasa y brilla','el y un','sol y caracol'],['pasa and brilla','el and un','sol and caracol'],2,'Escucha el final: sol y caracol terminan en «ol».','Listen to the end: sol and caracol both end in “ol.”']
+],badge:['¡Puedes encontrar las partes de otro poema!','You can find the parts of another poem!']},
+{id:'science',icon:'🌱',name:['Ciencias Naturales','Science'],title:['La cocina de las hojas','The leaf kitchen'],blurb:['Descubre cómo una planta usa la luz para hacer su alimento.','Find out how a plant uses light to make food.'],time:8,theme:'yellow',
+steps:[
+ ['Imagina una mini cocina','Imagine a tiny kitchen','Las hojas son como pequeñas cocinas. La planta usa la luz del Sol, el agua que toman las raíces y un gas del aire llamado dióxido de carbono.','Leaves are like tiny kitchens. The plant uses sunlight, water taken up by its roots, and a gas in the air called carbon dioxide.'],
+ ['La planta fabrica alimento','The plant makes food','Con ayuda de la luz, la planta fabrica un tipo de azúcar que le sirve de alimento. También libera oxígeno al aire. Esto se llama fotosíntesis.','With help from light, the plant makes a kind of sugar that it uses as food. It also releases oxygen into the air. This is called photosynthesis.'],
+ ['Dibuja y explica','Draw and explain','Dibuja una planta, un Sol y unas gotitas cerca de las raíces. Dibuja una flecha del aire hacia una hoja. Señala cada dibujo y explica qué usa la planta.','Draw a plant, a sun, and drops of water near the roots. Draw an arrow from the air toward a leaf. Point to each picture and explain what the plant uses.']
+],qs:[
+ ['¿Qué parte toma agua del suelo?','Which part takes in water from the soil?',['Flores','Raíces','Frutos'],['Flowers','Roots','Fruit'],1,'Las raíces toman agua del suelo.','Roots take up water from the soil.'],
+ ['¿Qué le da energía a la planta para hacer su alimento?','What gives the plant energy to make food?',['La luz del Sol','Una roca','El ruido'],['Sunlight','A rock','Noise'],0,'Con la energía de la luz, la planta puede fabricar azúcar.','The plant uses light energy to make sugar.'],
+ ['¿Qué gas libera la planta durante la fotosíntesis?','What gas does a plant release during photosynthesis?',['Vapor de agua','Dióxido de carbono','Oxígeno'],['Water vapor','Carbon dioxide','Oxygen'],2,'Durante la fotosíntesis, la planta libera oxígeno.','During photosynthesis, the plant releases oxygen.']
+],badge:['¡Ya puedes contar el secreto de las hojas!','You can tell the leaves’ secret now!']},
+{id:'social',icon:'🗺️',name:['Ciencias Sociales','Social Studies'],title:['Mi primer mapa','My first map'],blurb:['Lee un mapa sencillo y usa sus símbolos.','Read a simple map and use its symbols.'],time:8,theme:'sky',
+steps:[
+ ['Mira un lugar desde arriba','Look at a place from above','Un mapa es un dibujo de un lugar visto desde arriba, como si estuvieras en un helicóptero. Te ayuda a encontrar lugares y a saber por dónde ir.','A map is a drawing of a place from above, as if you were in a helicopter. It helps you find places and figure out where to go.'],
+ ['Busca la leyenda','Find the map key','La leyenda te dice qué significa cada dibujito. En este mapa, el árbol significa parque y el libro significa biblioteca. Desde la casa, mira hacia la derecha: ahí está la biblioteca.','A map key tells you what each little picture means. On this map, the tree means park and the book means library. Look to the right of the house: that’s the library.'],
+ ['Dibuja tu propio mapa','Draw your own map','Inventa un barrio con una casa, una calle y un parque. Dibuja un símbolo para cada lugar y explica tu leyenda. Después di cómo llegar de la casa al parque.','Invent a neighborhood with a house, a road, and a park. Draw a symbol for each place and explain your map key. Then say how to go from the house to the park.']
+],qs:[
+ ['¿Cómo se llama la lista que explica los símbolos?','What is the list that explains the symbols called?',['Leyenda','Semáforo','Calle'],['Map key','Traffic light','Road'],0,'La leyenda explica qué significa cada símbolo.','The map key explains what each symbol means.'],
+ ['¿Qué indica el libro en el mapa?','What does the book show on the map?',['Una casa','Una biblioteca','Un parque'],['A house','A library','A park'],1,'El libro indica la biblioteca.','The book shows the library.'],
+ ['Mira el mapa. ¿Dónde está el parque en relación con la casa?','Look at the map. Where is the park compared with the house?',['A la derecha','Debajo','Arriba'],['To the right','Below it','Above it'],2,'El árbol está encima de la casa en el dibujo.','The tree is above the house in the drawing.']
+],badge:['¡Puedes inventar otra ruta en tu mapa!','You can make up another route on your map!']}
+];
+if(typeof module==='object')module.exports=subjects;
+

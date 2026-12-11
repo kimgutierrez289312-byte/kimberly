@@ -1,0 +1,14 @@
+.distance-map{margin:.95rem 0;padding:clamp(.8rem,3.1vw,1.3rem);border:2px solid #bca5ef;border-radius:1.05rem;color:#251d3d;background:#fbf8ff}
+.distance-map .map-kicker{margin:0 0 .15rem;color:#4b3276;font-weight:800}
+.distance-map h4{margin:.15rem 0 .35rem;font-size:clamp(1.25rem,4.3vw,1.7rem);line-height:1.22}
+.distance-map p{margin:.35rem 0 .62rem;line-height:1.4}
+.distance-map .route-label{display:block;margin:.15rem 0;font-weight:750}
+.distance-map .model-route{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem;margin:.32rem 0 .75rem;padding:0;list-style:none}
+.distance-map .model-tile{display:grid;place-items:center;min-width:1.85rem;min-height:1.85rem;padding:.2rem .36rem;border:1px solid #6f4a9e;border-radius:.38rem;background:#ece0ff;color:#44216d;font-weight:800;font-variant-numeric:tabular-nums}
+.distance-map .model-tile.second{background:#c9efda;border-color:#328e5d;color:#153f31}
+.distance-map .model-tile.off{background:#e8e6eb;border-color:#76727c;color:#4d4955;border-style:dashed}
+.distance-map .model-tile.scaled{width:min(calc(var(--tile-units) * 2.7rem),74%)}
+.distance-map .map-equation{font-weight:850;font-size:clamp(1.18rem,4.2vw,1.7rem);color:#231643;margin:.45rem 0 .6rem;overflow-wrap:anywhere}
+.distance-map .map-actions{display:flex;flex-wrap:wrap;gap:.45rem;margin:.55rem 0 .25rem}
+.distance-map .map-actions button{min-height:2.75rem}
+.distance-map .map-alt{margin:.7rem 0 0;display:flex;flex-wrap:wrap;gap:.4rem}

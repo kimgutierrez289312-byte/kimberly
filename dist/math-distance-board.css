@@ -1,0 +1,19 @@
+.distance-board{margin:.9rem 0 1rem;padding:clamp(.85rem,3vw,1.4rem);border-radius:1.15rem;border:.24rem solid #accbb9;background:#133f36;color:#f8fff7;box-shadow:0 3px 0 #d8e7df}
+.distance-board[hidden]{display:none}
+.distance-board .board-kicker{margin:0 0 .45rem;color:#d7f7d5;font-weight:800}
+.distance-board h4{margin:.1rem 0 .35rem;font-size:clamp(1.35rem,4.5vw,1.9rem);color:#fff;line-height:1.2}
+.distance-board p{margin:.4rem 0 .75rem;line-height:1.45}
+.board-cards{display:flex;flex-wrap:wrap;gap:.65rem;margin:.5rem 0 .8rem}
+.board-cards div{display:grid;gap:.1rem;padding:.45rem .72rem;background:#315950;border:1px solid #91b4a1;border-radius:.6rem}
+.board-cards b{color:#ffed9b;font-size:1.18rem}
+.distance-board .board-equation{font-size:clamp(1.4rem,5.7vw,2.15rem);font-weight:800;color:#ffed9b;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.board-trail{display:flex;align-items:center;flex-wrap:wrap;gap:.35rem;margin:.5rem 0 .8rem;padding:0;list-style:none}
+.board-trail li{display:grid;place-items:center;min-width:2.2rem;min-height:2.2rem;padding:.15rem .33rem;border:1px dashed #a6c8ba;border-radius:.48rem}
+.board-trail .been{background:#d7f7d5;color:#143c32;border-style:solid;font-weight:850}
+.board-trail .here{background:#ffed9b;color:#284030;border-color:#ffed9b}
+.distance-board .board-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.8rem}
+.distance-board button{font-size:1rem;min-height:2.75rem}
+.distance-board button.outline{background:#f5fbf6;color:#173c34;border-color:#9cc0aa}
+.distance-board button.primary{background:#ffed9b;color:#283b2f;border-color:#ead273;box-shadow:0 2px 0 #b8a251}
+.distance-board button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.distance-board-opener{margin:.65rem 0}

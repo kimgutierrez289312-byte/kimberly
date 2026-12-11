@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Clase musical bilingüe para aprender At the North Pole: video, vocabulario con audio, rimas y retos.">
+<title>Misión Polo Norte · North Pole Mission</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="voice-clips.js"></script><script defer src="guided.js"></script><script defer src="recall.js"></script><script defer src="lesson.js"></script><script defer src="catalog.js"></script><script defer src="app.js"></script>
+<link rel="stylesheet" href="guided.css"><link rel="stylesheet" href="catalog.css"><link rel="stylesheet" href="challenge.css">
+<link rel="stylesheet" href="game-theme.css">
+</head>
+<body class="game-ui snow-class">
+<header class="top"><div class="wrap bar"><a class="brand" id="class-home" href="./"><span class="logo" aria-hidden="true">🏠</span> <span data-copy="Volver a mi clase|Back to my class">Volver a mi clase</span></a><button id="catalog-open" class="catalog-open" type="button" data-action="open-catalog" aria-haspopup="dialog" aria-controls="word-catalog"><span aria-hidden="true">📖</span> <span data-copy="Banco de palabras|Word bank">Banco de palabras</span></button><div class="lang" aria-label="Language / Idioma"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div></div></header>
+<main class="wrap" id="inicio">
+<section class="hero" aria-labelledby="title">
+ <div class="hero-copy"><div class="eyebrow"><span>✦</span> <span data-copy="INGLÉS · LECCIÓN 1|ENGLISH · LESSON 1">INGLÉS · LECCIÓN 1</span></div>
+ <h1 id="title">At the <br>North Pole<span>.</span></h1>
+ <p class="sub" data-copy="Una aventura de nieve, rimas y canciones.|A snowy adventure with rhymes and songs.">Una aventura de nieve, rimas y canciones.</p>
+ <div class="pills"><span data-copy="⏱ 25 minutos|⏱ 25 minutes">⏱ 25 minutos</span><span data-copy="🎧 Inglés + español|🎧 English + Spanish">🎧 Inglés + español</span><span data-copy="⭐ 8 años|⭐ Age 8">⭐ 8 años</span></div>
+ <div class="actions"><a class="primary" href="#clase" data-jump="0" data-copy="Empezar la misión|Start the mission">Empezar la misión</a><button type="button" class="outline" data-audio="intro" data-copy="🔊 Escuchar bienvenida|🔊 Hear the welcome">🔊 Escuchar bienvenida</button></div></div>
+ <div class="scene"><img src="snow.svg" alt="" width="580" height="420"></div>
+</section>
+<section id="clase" class="lesson" aria-label="Clase / Class">
+ <div class="route-head"><div><div class="eyebrow" data-copy="TU RUTA EN LA NIEVE|YOUR SNOWY TRAIL">TU RUTA EN LA NIEVE</div><h2 data-copy="Misión 1: Polo Norte|Mission 1: North Pole">Misión 1: Polo Norte</h2></div><div class="progress-block"><progress id="progress" max="5" value="0" aria-label="Progreso / Progress"></progress><span id="progress-label"></span></div></div>
+ <nav id="stops" class="stops" aria-label="Misiones / Missions"></nav>
+ <section class="panel" id="panel" aria-labelledby="mission-title"></section>
+ <p id="announcement" class="sr" aria-live="polite"></p>
+</section>
+<section class="grown"><details><summary data-copy="Para quien acompaña|For grown-ups">Para quien acompaña</summary><p data-copy="Plan de 25 minutos: escuchar 4, vocabulario 5, rimas 5, cantar 6 y reto 5. Pide una respuesta a la vez. Si una palabra se le olvida, ofrece el dibujo primero y el audio después. No hace falta cantar perfecto; al volver mañana, prueba una vez sin mirar las pistas.|25-minute plan: listen 4, words 5, rhymes 5, sing 6, quiz 5. Invite one answer at a time. If a word is tricky, offer the picture first and then the audio. Singing perfectly is not the goal; tomorrow, try once without the clues."></p></details></section>
+</main>
+<dialog class="catalog-dialog" id="word-catalog" aria-labelledby="catalog-title" aria-describedby="catalog-info">
+ <div class="catalog-dialog-head">
+  <h2 id="catalog-title" data-copy="Banco de palabras|Word bank">Banco de palabras</h2>
+  <button type="button" class="outline" id="catalog-close" data-action="close-catalog" data-copy="Cerrar|Close" autofocus>Cerrar</button>
+  <p id="catalog-info"></p>
+ </div>
+ <div class="catalog-dialog-body" id="catalog-body"></div>
+</dialog>
+<footer class="wrap"><div><strong>❄ North Pole Mission</strong><span data-copy="Hecho para aprender jugando.|Made for playful learning.">Hecho para aprender jugando.</span></div><div><a href="https://supersimple.com/song/at-the-north-pole/" target="_blank" rel="noopener noreferrer">Super Simple Songs</a><span data-copy="Canción y video originales: Skyship Entertainment.|Original song and video: Skyship Entertainment.">Canción y video originales: Skyship Entertainment.</span></div></footer>
+</body>
+</html>
